@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" viewBox="0 0 1120 610" role="img" aria-labelledby="title desc">
+<title id="title">GoalPilot 单轮协商与用户确认</title>
+<desc id="desc">四周目标和有效记忆进入编排器，常规重排跳过模型，复杂取舍经三个角色和规则校验，失败转人工，提案确认才保存。</desc>
+<defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#507079" d="M0 0 8 4 0 8Z"/></marker>
+ <style>
+ text{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;fill:#143644;font-size:20px;text-anchor:middle;font-weight:600}
+ .sub{font-size:16px;font-weight:400;fill:#405e6a}
+ .label{font-size:15px;fill:#355969;font-weight:500}
+ .link{stroke:#507079;stroke-width:2;fill:none;marker-end:url(#arrow)}
+ .box{fill:white;stroke:#bed1d6;stroke-width:1.5}
+ .role{fill:#e1f4ef;stroke:#7fbcae;stroke-width:1.5}
+ </style>
+</defs>
+<rect width="1120" height="610" rx="20" fill="#f4f8f9"/>
+<text x="36" y="46" style="text-anchor:start;font-size:26px">GoalPilot   /   一份提案如何产生</text>
+<text x="1084" y="44" style="text-anchor:end" class="sub">公开版 · 单轮协商 · 离线角色响应</text>
+<rect x="36" y="77" width="290" height="90" rx="14" class="box"/>
+<text x="181" y="114">四周目标 → 每周任务</text><text class="sub" x="181" y="144">时长 · 可用时间 · 锁定块</text>
+<rect x="398" y="77" width="324" height="90" rx="14" fill="#153e50"/>
+<text x="560" y="114" style="fill:white">中央编排器</text><text x="560" y="144" style="fill:#d5e8ec;font-size:16px">固定快照 · 版本 · 共享预算</text>
+<rect x="794" y="77" width="290" height="90" rx="14" class="box"/>
+<text x="939" y="114">L0 / L1 / L2 分层记忆</text><text class="sub" x="939" y="144">会话 · 选择记录 · 有效偏好</text>
+<path class="link" d="M326 122H394"/><path class="link" d="M794 122H726"/>
+<path class="link" d="M475 167V205H159V249"/><text x="309" y="196" class="label">需要取舍</text>
+<path class="link" d="M645 167V205H1017V249"/><text x="823" y="195" class="label">常规重排 · 零模型调用</text>
+<rect x="36" y="252" width="246" height="92" rx="14" class="role"/>
+<text x="159" y="289">规划者 · Planner</text><text x="159" y="320" class="sub">提出方案 A，标明来源</text>
+<rect x="322" y="252" width="236" height="92" rx="14" class="role"/>
+<text x="440" y="289">协商者 · Negotiator</text><text x="440" y="320" class="sub">接受 A 或提出反案 B</text>
+<rect x="598" y="252" width="262" height="92" rx="14" class="role"/>
+<text x="729" y="289">校验者 · Validator</text><text x="729" y="320" class="sub">选 A、选 B 或转人工</text>
+<rect x="900" y="252" width="184" height="92" rx="14" class="box"/>
+<text x="992" y="289">规则路径</text><text x="992" y="320" class="sub">跳过角色调用</text>
+<path class="link" d="M558 298H594"/><path class="link" d="M282 298H318"/>
+<text x="313" y="383" class="label">角色间传递原始输入、候选方案与程序校验结果</text>
+<path class="link" d="M729 344V391H646V423"/>
+<text x="800" y="382" class="label">选择已有方案</text>
+<path class="link" d="M992 344V470H760"/>
+<rect x="364" y="427" width="392" height="86" rx="14" class="box"/>
+<text x="560" y="460">程序校验与提案准入</text><text class="sub" x="560" y="490">检查约束、版本和引用来源</text>
+<path class="link" d="M421 513V562H292"/><path class="link" d="M560 513V532"/>
+<text x="357" y="551" class="label">冲突 / 失败</text>
+<rect x="36" y="534" width="252" height="55" rx="12" fill="#ffe6ce"/>
+<text x="162" y="569">转人工 · 不写计划</text>
+<rect x="440" y="536" width="240" height="53" rx="12" fill="#d8e9fa"/>
+<text x="560" y="569">待用户确认</text>
+<path class="link" d="M680 562H827"/><text class="label" x="754" y="551">确认后</text>
+<rect x="831" y="534" width="253" height="55" rx="12" fill="#cdece4"/>
+<text x="957" y="569">保存计划</text>
+</svg>
